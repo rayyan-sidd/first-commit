@@ -9,7 +9,7 @@
 
 ## Handling shared-file merge conflicts
 
-The shared HTML approach deliberately prioritizes simplicity. Concurrent insertions at the same place can conflict. For small groups, merge one or two PRs first, then have the next group sync their forks before editing. For a larger group, let everyone open a PR, merge clean PRs first, then work through conflicts together. In the GitHub conflict editor (if available), retain both blocks, remove conflict markers, and verify the page. Do not use automatic accept-current/incoming blindly. If a conflict needs local resolution, help the contributor merge the upstream main branch into their contribution branch, preserve all cards, commit, and push. This is an opportunity to demonstrate a real Git concept, but avoid making conflict resolution mandatory for every student.
+The shared HTML approach deliberately prioritizes simplicity. Concurrent insertions at the same place can conflict. For small groups, merge one or two PRs first, then have the next group sync their forks before editing. For a larger group, let everyone open a PR, merge clean PRs first, then work through conflicts together. In the GitHub conflict editor (if available), retain both blocks, remove conflict markers and verify the page. Do not use automatic accept-current/incoming blindly. If a conflict needs local resolution, help the contributor merge the upstream main branch into their contribution branch, preserve all cards, commit and push. This is an opportunity to demonstrate a real Git concept, but avoid making conflict resolution mandatory for every student.
 
 ## Before sharing
 
