@@ -2,7 +2,7 @@
 
 > Every journey starts with a commit.
 
-A beginner-friendly open-source practice repository. Add your name to the contributor wall and learn the fork → branch → commit → pull request workflow. No frameworks, dependencies, or programming experience required.
+A beginner-friendly open-source practice repository. Add your name to the contributor wall and learn the fork → branch → commit → pull request workflow. No frameworks, dependencies or programming experience required.
 
 ## Make your first contribution
 
@@ -23,7 +23,7 @@ A beginner-friendly open-source practice repository. Add your name to the contri
    <article class="profile-card">
      <div class="avatar" aria-hidden="true">&lt;/&gt;</div>
      <h3>Your Name</h3>
-     <span class="badge">✦ First contributor</span>
+     <span class="badge">✦ First contribution</span>
    </article>
    ```
 
@@ -36,22 +36,22 @@ A beginner-friendly open-source practice repository. Add your name to the contri
    git push -u origin add-my-profile
    ```
 
-8. On GitHub, open your fork and select **Compare & pull request**. Check that the base repository is the original repository, the base branch is `main`, and the compare branch is your new branch. Create the pull request.
+8. On GitHub, open your fork and select **Compare & pull request**. Check that the base repository is the original repository, the base branch is `main` and the compare branch is your new branch. Create the pull request.
 9. Wait for the maintainer to review your pull request. If changes are requested, update the same branch and push again. Once merged, your card joins the wall!
 
 ### No Git installed?
 
-Fork the repo, create a branch in your fork using the branch selector, open `index.html`, and use the pencil icon to edit. Commit to your branch and open a pull request into the original repository. This is a fallback; the terminal workflow teaches Git itself.
+Fork the repo, create a branch in your fork using the branch selector, open `index.html` and use the pencil icon to edit. Commit to your branch and open a pull request into the original repository. This is a fallback; the terminal workflow teaches Git itself.
 
 ### A note on conflicts
 
-Everyone edits the same HTML file. If several people add profiles in the same spot, their pull requests may conflict. Sync your fork before starting, and ask the maintainer for help if a conflict appears. When resolving a conflict, keep both contributors' cards and remove all conflict markers. Never overwrite someone else's profile.
+Everyone edits the same HTML file. If several people add profiles in the same spot, their pull requests may conflict. Sync your fork before starting and ask the maintainer for help if a conflict appears. When resolving a conflict, keep both contributors' cards and remove all conflict markers. Never overwrite someone else's profile.
 
 ## Files
 
-- `index.html` — page and contributor cards
-- `style.css` — responsive design
-- `script.js` — search and live profile count
+- `index.html` -> page and contributor cards
+- `style.css` -> responsive design
+- `script.js` -> search and live profile count
 
 ## About
 
