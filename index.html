@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A wall celebrating first-time open-source contributors.">
+  <title>The First Commit | Contributor Wall</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="shell topbar">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">&gt;_</span> the-first-commit</a>
+    <a class="nav-link" href="README.md">Contribution guide ↗</a>
+  </header>
+
+  <main id="top" class="shell">
+    <section class="hero">
+      <p class="eyebrow"><span class="dot"></span> OPEN SOURCE · DAY ONE</p>
+      <h1>Every journey starts<br>with <em>a commit.</em></h1>
+      <p class="intro">Your first contribution doesn't have to change the world. It just has to be yours. Meet the developers taking their first step into open source.</p>
+      <a class="cta" href="#wall">Explore the contributor wall <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section id="wall" aria-labelledby="wall-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / THE COMMUNITY</p><h2 id="wall-heading">Contributor wall</h2></div>
+        <p id="contributor-count" class="count" aria-live="polite"></p>
+      </div>
+      <label class="search-label" for="search">Find a contributor</label>
+      <input id="search" class="search" type="search" placeholder="Search by name..." autocomplete="off">
+      <div class="profile-grid" id="profiles">
+
+        <!-- EXAMPLES: The host can replace or remove these before the webinar. -->
+        <!-- PROFILE START: Copy this entire block, including the article tags. -->
+        <article class="profile-card">
+          <div class="avatar" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Alex (demo)</h3>
+          <span class="badge">✦ First contributor</span>
+        </article>
+        <!-- PROFILE END -->
+
+        <article class="profile-card">
+          <div class="avatar" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Ananya (demo)</h3>
+          <span class="badge">✦ First contributor</span>
+        </article>
+
+        <!-- ADD YOUR PROFILE HERE: Paste a copied block and change the name. -->
+
+      </div>
+      <p id="no-results" hidden>No matching contributors found.</p>
+      <div class="join-note"><span aria-hidden="true">+</span><div><strong>You're next.</strong><p>Fork. Edit. Commit. Open a pull request. Join the wall.</p></div></div>
+    </section>
+  </main>
+  <footer class="shell">Made for curious developers. <span>Small commits. Big beginnings.</span></footer>
+</body>
+</html>
