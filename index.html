@@ -3,35 +3,57 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A wall celebrating first-time open-source contributors.">
-  <title>The First Commit | Contributor Wall</title>
+  <meta name="description" content="The First Commit — an open-source learning initiative by GDGC IUL.">
+  <title>The First Commit | GDGC IUL</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
-  <header class="shell topbar">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">&gt;_</span> the-first-commit</a>
-    <a class="nav-link" href="README.md">Contribution guide ↗</a>
+<body id="top">
+  <header class="topbar">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top" aria-label="GDGC IUL — The First Commit">
+        <svg class="brand-mark" viewBox="0 0 48 36" aria-hidden="true" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 7 5 18" stroke="#4285F4"/><path d="M5 18 18 29" stroke="#EA4335"/>
+          <path d="M30 7 43 18" stroke="#34A853"/><path d="M43 18 30 29" stroke="#FBBC04"/>
+        </svg>
+        <span>GDGC IUL <small>The First Commit</small></span>
+      </a>
+      <a class="nav-link" href="https://github.com/rayyan-sidd/first-commit#readme" target="_blank" rel="noopener noreferrer">Contribution guide <span aria-hidden="true">↗</span></a>
+    </div>
   </header>
 
-  <main id="top" class="shell">
-    <section class="hero">
-      <p class="eyebrow"><span class="dot"></span> OPEN SOURCE · DAY ONE</p>
-      <h1>Every journey starts<br>with <em>a commit.</em></h1>
-      <p class="intro">Your first contribution doesn't have to change the world. It just has to be yours. Meet the developers taking their first step into open source.</p>
-      <a class="cta" href="#wall">Explore the contributor wall <span aria-hidden="true">↓</span></a>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="color-dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span> A GDGC IUL INITIATIVE</p>
+        <h1 id="hero-title">Every journey starts<br>with <em><span>a</span> <span>commit.</span></em></h1>
+        <p class="intro">Your first contribution doesn't have to change the world. It just has to be yours. Take your first step into open source with Google Developer Groups on Campus, Integral University.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#wall">Explore contributors <span aria-hidden="true">↓</span></a>
+          <a class="secondary-cta" href="https://github.com/rayyan-sidd/first-commit" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-tile tile-blue"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="m29 22-19 18 19 18m22-36 19 18-19 18M46 15 34 65"/></svg></div>
+        <div class="art-tile tile-yellow"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M40 9v62M9 40h62M18 18l44 44m0-44L18 62"/></svg></div>
+        <div class="art-tile tile-green"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><circle cx="24" cy="17" r="7"/><circle cx="24" cy="63" r="7"/><circle cx="58" cy="17" r="7"/><path d="M24 24v32m34-32v8c0 13-13 17-34 17"/></svg></div>
+        <div class="art-tile tile-red"><svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="40" r="28"/><path d="m27 40 9 9 18-19"/></svg></div>
+        <span class="art-caption">FORK · COMMIT · CONTRIBUTE</span>
+      </div>
     </section>
 
-    <section id="wall" aria-labelledby="wall-heading">
+    <section class="wall" id="wall" aria-labelledby="wall-heading">
       <div class="section-heading">
-        <div><p class="eyebrow">01 / THE COMMUNITY</p><h2 id="wall-heading">Contributor wall</h2></div>
+        <div><p class="eyebrow">01 / THE COMMUNITY</p><h2 id="wall-heading">Contributor wall</h2><p class="wall-intro">Meet the developers taking their first step into open source.</p></div>
         <p id="contributor-count" class="count" aria-live="polite"></p>
       </div>
       <label class="search-label" for="search">Find a contributor</label>
-      <input id="search" class="search" type="search" placeholder="Search by name..." autocomplete="off">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5" stroke-linecap="round"/></svg>
+        <input id="search" class="search" type="search" placeholder="Search by name..." autocomplete="off">
+      </div>
       <div class="profile-grid" id="profiles">
 
-        <!-- EXAMPLES: The host can replace or remove these before the webinar. -->
         <!-- PROFILE START: Copy this entire block, including the article tags. -->
         <article class="profile-card">
           <div class="avatar" aria-hidden="true">&lt;/&gt;</div>
@@ -44,9 +66,13 @@
 
       </div>
       <p id="no-results" hidden>No matching contributors found.</p>
-      <div class="join-note"><span aria-hidden="true">+</span><div><strong>You're next.</strong><p>Fork. Edit. Commit. Open a pull request. Join the wall.</p></div></div>
+      <div class="join-note">
+        <span class="join-icon" aria-hidden="true">+</span>
+        <div><strong>You're next.</strong><p>Fork. Edit. Commit. Open a pull request. Join the community.</p></div>
+        <a href="https://github.com/rayyan-sidd/first-commit#readme" target="_blank" rel="noopener noreferrer">Get started ↗</a>
+      </div>
     </section>
   </main>
-  <footer class="shell">Made for curious developers. <span>Small commits. Big beginnings.</span></footer>
+  <footer class="shell footer"><div><strong>GDGC IUL</strong><span>Google Developer Groups on Campus · Integral University</span></div><p>Small commits. Big beginnings.</p></footer>
 </body>
 </html>
