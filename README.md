@@ -10,8 +10,8 @@ A beginner-friendly open-source practice repository. Add your name to the contri
 2. Clone **your fork** (replace `YOUR_USERNAME` with your GitHub username):
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/the-first-commit.git
-   cd the-first-commit
+   git clone https://github.com/YOUR_USERNAME/first-commit.git
+   cd first-commit
    git switch -c add-my-profile
    ```
 
