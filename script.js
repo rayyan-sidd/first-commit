@@ -1,10 +1,9 @@
-// Find the cards and the search input.
 const cards = document.querySelectorAll('.profile-card');
 const search = document.querySelector('#search');
 const count = document.querySelector('#contributor-count');
 const noResults = document.querySelector('#no-results');
 
-// Show the number of profiles and filter by name.
+
 function filterProfiles() {
   const query = search.value.trim().toLowerCase();
   let visible = 0;
